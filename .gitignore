@@ -1,0 +1,11 @@
+.venv/
+.venv-wsl/
+__pycache__/
+*.pyc
+.pytest_cache/
+dados/
+lakehouse/bronze/
+lakehouse/silver/
+lakehouse/_metadados/
+.streamlit/secrets.toml
+.env
